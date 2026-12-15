@@ -29,6 +29,10 @@
 		A10000000000000000000008 /* MainTabBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000018 /* MainTabBar.swift */; };
 		A10000000000000000000009 /* ToolsHubView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000019 /* ToolsHubView.swift */; };
 		AD4F7125E30B6248F915CD77 /* KeyboardDismiss.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C3E6014D2FA5137E804BC66 /* KeyboardDismiss.swift */; };
+		B30000000000000000000021 /* SetupResolver.swift in Sources */ = {isa = PBXBuildFile; fileRef = B30000000000000000000011 /* SetupResolver.swift */; };
+		B30000000000000000000022 /* RemoteEntryProbe.swift in Sources */ = {isa = PBXBuildFile; fileRef = B30000000000000000000012 /* RemoteEntryProbe.swift */; };
+		B30000000000000000000023 /* LaunchSessionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B30000000000000000000013 /* LaunchSessionStore.swift */; };
+		B30000000000000000000024 /* WebDocumentSurfaceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B30000000000000000000014 /* WebDocumentSurfaceView.swift */; };
 		BBF6F961AFA84E5DE7FC4D54 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3ED98C4CA45DA4F52FA9DF8 /* SceneDelegate.swift */; };
 		C075A1868A4B5CC7F2D7AD12 /* RecipeBookView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A6B80144E1A9D3CB09D88D7 /* RecipeBookView.swift */; };
 		C832D938B8E90B70D4596C7D /* PhotoDisk.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28A721EB267C8724F111248B /* PhotoDisk.swift */; };
@@ -69,6 +73,10 @@
 		A10000000000000000000017 /* OnboardingFlow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingFlow.swift; sourceTree = "<group>"; };
 		A10000000000000000000018 /* MainTabBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabBar.swift; sourceTree = "<group>"; };
 		A10000000000000000000019 /* ToolsHubView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolsHubView.swift; sourceTree = "<group>"; };
+		B30000000000000000000011 /* SetupResolver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetupResolver.swift; sourceTree = "<group>"; };
+		B30000000000000000000012 /* RemoteEntryProbe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteEntryProbe.swift; sourceTree = "<group>"; };
+		B30000000000000000000013 /* LaunchSessionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchSessionStore.swift; sourceTree = "<group>"; };
+		B30000000000000000000014 /* WebDocumentSurfaceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebDocumentSurfaceView.swift; sourceTree = "<group>"; };
 		C753613E0C8B62EAA7E5F36C /* AppLinks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLinks.swift; sourceTree = "<group>"; };
 		CF619347052D846A1B37EF99 /* Charts.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Charts.framework; path = System/Library/Frameworks/Charts.framework; sourceTree = SDKROOT; };
 		D525A35E207EF746601898C2 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
@@ -133,6 +141,7 @@
 				48807C87F688F041D4BA7F6B /* Models */,
 				9CA9B4003C6D96D8E5BD6786 /* Persistence */,
 				9039557145F05B966636B748 /* Resources */,
+				B30000000000000000000001 /* setup */,
 				9B7189859C51413048CDEA0E /* Theme */,
 				46126010B3130FE84EAE07BF /* Utilities */,
 				406CDC09F53BB9E9B5EFA98F /* Views */,
@@ -215,6 +224,17 @@
 				A10000000000000000000019 /* ToolsHubView.swift */,
 			);
 			path = Tools;
+			sourceTree = "<group>";
+		};
+		B30000000000000000000001 /* setup */ = {
+			isa = PBXGroup;
+			children = (
+				B30000000000000000000013 /* LaunchSessionStore.swift */,
+				B30000000000000000000012 /* RemoteEntryProbe.swift */,
+				B30000000000000000000011 /* SetupResolver.swift */,
+				B30000000000000000000014 /* WebDocumentSurfaceView.swift */,
+			);
+			path = setup;
 			sourceTree = "<group>";
 		};
 		E21589201AFACD0010320128 /* Desk */ = {
@@ -361,6 +381,10 @@
 				8A91B0C2D3E4F5061728394A /* KitchenTools.swift in Sources */,
 				AD4F7125E30B6248F915CD77 /* KeyboardDismiss.swift in Sources */,
 				4D5E6F708192A3B4C5D6E7F8 /* KitchenHelpers.swift in Sources */,
+				B30000000000000000000021 /* SetupResolver.swift in Sources */,
+				B30000000000000000000022 /* RemoteEntryProbe.swift in Sources */,
+				B30000000000000000000023 /* LaunchSessionStore.swift in Sources */,
+				B30000000000000000000024 /* WebDocumentSurfaceView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -379,13 +403,12 @@
 				INFOPLIST_KEY_CFBundleDisplayName = "Calmistry Pantry";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0.1;
+				MARKETING_VERSION = 1.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.alf.c4lm1stryd81lyc0mp3n10n;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -463,13 +486,12 @@
 				INFOPLIST_KEY_CFBundleDisplayName = "Calmistry Pantry";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0.1;
+				MARKETING_VERSION = 1.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.alf.c4lm1stryd81lyc0mp3n10n;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";

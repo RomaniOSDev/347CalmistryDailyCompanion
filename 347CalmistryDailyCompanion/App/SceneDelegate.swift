@@ -1,8 +1,8 @@
 import UIKit
-import SwiftUI
 
 class SceneDelegate: UIResponder, UIWindowSceneDelegate {
     var window: UIWindow?
+    private var setupResolver: SetupResolver?
 
     func scene(_ scene: UIScene, willConnectTo session: UISceneSession, options connectionOptions: UIScene.ConnectionOptions) {
         guard let windowScene = (scene as? UIWindowScene) else { return }
@@ -27,13 +27,10 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
         UINavigationBar.appearance().tintColor = .white
         UIToolbar.appearance().tintColor = UIColor(named: "AppPrimary")
 
-        let root = UIHostingController(rootView: ContentView())
-        root.view.backgroundColor = meadow
-        root.view.isOpaque = true
-
         window = UIWindow(windowScene: windowScene)
         window?.backgroundColor = meadow
-        window?.rootViewController = root
+        setupResolver = SetupResolver(window: window)
+        window?.rootViewController = setupResolver?.resolveEntryViewController()
         window?.makeKeyAndVisible()
     }
 
